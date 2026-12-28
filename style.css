@@ -1,0 +1,40 @@
+body {
+
+  background-color: rgb(95, 128, 156);
+margin: 0;
+padding: 1px;
+  height: 100vh;
+}
+div{
+
+  font-size: 36px;
+  
+}
+header {
+  background-color: grey;
+  color:black;
+  
+}
+
+
+nav {
+  background-color: #263445;
+  padding: 20px 40px;
+  line-height: 1.7;
+}
+
+nav a:hover {
+color: rgba(255, 255, 0, 0.831);
+}
+
+img{
+  padding: 100px;
+  margin:auto;
+}
+
+footer {
+  padding: 25px;
+  background-color: gray;
+  color: rgb(46, 10, 10);
+  margin-top: 750px;
+}
